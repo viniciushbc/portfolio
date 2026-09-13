@@ -1,0 +1,163 @@
+/* ===== Coleção de Criações — page-specific styles ===== */
+/* Reuses tokens, nav, carousel, lightbox and footer rules from styles.css */
+
+/* ---- Nav back link (distinct from index.html's menu items) ---- */
+.nav__back {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.4rem 0.9rem;
+  border-radius: 999px;
+  border: 1px solid var(--border);
+  color: var(--text-secondary);
+  font-size: 0.78rem;
+  font-weight: 500;
+  transition: all var(--transition);
+}
+
+.nav__back:hover {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: var(--accent-glow);
+}
+
+.nav__back svg { flex-shrink: 0; }
+
+/* ---- Hero ---- */
+.colecao-hero {
+  padding: calc(var(--nav-height) + 4.5rem) 0 4rem;
+  position: relative;
+}
+
+.colecao-hero::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: -10%;
+  width: 480px;
+  height: 480px;
+  background: radial-gradient(circle, rgba(52, 211, 153, 0.07) 0%, transparent 70%);
+  border-radius: 50%;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.colecao-hero__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  color: var(--accent);
+  letter-spacing: 0.5px;
+  margin-bottom: 1rem;
+}
+
+.colecao-hero__title {
+  font-size: clamp(2.75rem, 7vw, 4.75rem);
+  font-weight: 900;
+  line-height: 1.02;
+  letter-spacing: -2px;
+  margin-bottom: 1.5rem;
+}
+
+.colecao-hero__lede {
+  max-width: 46ch;
+  font-size: 1.1rem;
+  color: var(--text-secondary);
+  line-height: 1.7;
+}
+
+/* ---- Craft sections ---- */
+.craft {
+  padding: 4.5rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.craft__inner {
+  display: grid;
+  grid-template-columns: 0.85fr 1.15fr;
+  gap: 3rem;
+  align-items: center;
+}
+
+.craft--reverse .craft__inner { grid-template-columns: 1.15fr 0.85fr; }
+.craft--reverse .craft__text { order: 2; }
+.craft--reverse .craft__media { order: 1; }
+
+.craft__title {
+  font-size: clamp(1.6rem, 3.2vw, 2.25rem);
+  font-weight: 800;
+  letter-spacing: -0.5px;
+  line-height: 1.1;
+  margin-bottom: 1rem;
+}
+
+.craft__desc {
+  color: var(--text-secondary);
+  font-size: 0.98rem;
+  line-height: 1.7;
+  max-width: 40ch;
+  margin-bottom: 1.5rem;
+}
+
+.craft__tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--accent);
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+/* ---- Carousel wrapper (defines the aspect ratio the shared .carousel fills) ---- */
+/* object-fit: contain, so portrait photos, landscape group shots and square
+   logos all show in full without cropping, regardless of section. */
+.craft-carousel {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  border-radius: 10px;
+  overflow: hidden;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+}
+
+.craft-carousel .carousel__slide {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 0.85rem;
+  cursor: zoom-in;
+}
+
+.craft-carousel__caption {
+  margin-top: 0.85rem;
+  font-size: 0.82rem;
+  color: var(--text-muted);
+  min-height: 1.4em;
+}
+
+/* ---- Responsive ---- */
+@media (max-width: 760px) {
+  .craft__inner,
+  .craft--reverse .craft__inner {
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+  }
+
+  .craft__text,
+  .craft--reverse .craft__text { order: 1; }
+  .craft__media,
+  .craft--reverse .craft__media { order: 2; }
+
+  .craft { padding: 3rem 0; }
+  .colecao-hero { padding: calc(var(--nav-height) + 2.5rem) 0 2.5rem; }
+}
+
+/* ---- Footer back link ---- */
+.footer__back {
+  display: inline-block;
+  margin-top: 0.5rem;
+  font-size: 0.78rem;
+  color: var(--text-muted);
+  transition: color var(--transition);
+}
+
+.footer__back:hover { color: var(--accent); }
