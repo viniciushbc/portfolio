@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Vinícius Budag · Desenvolvedor Full-Stack</title>
-  <meta name="description" content="Portfólio de Vinícius Budag Coelho — Desenvolvedor Back-End & Full-Stack." />
+  <meta name="description" content="Portfólio de Vinícius Budag Coelho — Desenvolvedor Full-Stack." />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
@@ -15,7 +15,6 @@
     <div class="nav__container">
       <a href="#hero" class="nav__logo">vinícius budag</a>
       <ul class="nav__menu" id="navMenu">
-        <li><a href="#about" class="nav__link" data-i18n="nav.about">Sobre</a></li>
         <li><a href="#experience" class="nav__link" data-i18n="nav.experience">Experiência</a></li>
         <li><a href="#skills" class="nav__link">Skills</a></li>
         <li><a href="#projects" class="nav__link" data-i18n="nav.projects">Projetos</a></li>
@@ -39,74 +38,28 @@
   <!-- Hero -->
   <section class="hero" id="hero">
     <div class="hero__container">
-      <h1 class="hero__name fade-up">Vinícius Budag<span class="accent">.</span></h1>
-      <h2 class="hero__title fade-up" data-i18n="hero.title">Desenvolvedor Full-Stack.</h2>
-      <p class="hero__description fade-up" data-i18n="hero.desc">
-        Foco em back-end, arquitetura de APIs e sistemas em produção com .NET, NestJS e Angular.
-      </p>
-      <div class="hero__actions fade-up">
-        <a href="assets/cv-vinicius-budag.pdf" download class="btn btn--primary" data-i18n="hero.cv">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-          Download CV
-        </a>
-        <a href="#contact" class="btn btn--outline" data-i18n="hero.contact">Fale comigo</a>
+      <div class="hero__inner">
+        <div class="hero__photo fade-up">
+          <!-- Coloque sua foto em: assets/photo.jpg -->
+          <img src="assets/photo.jpg" alt="Vinícius Budag" class="hero__photo-img"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
+          <div class="hero__photo-fallback">VB</div>
+        </div>
+        <div class="hero__content">
+          <h1 class="hero__name fade-up">Vinícius Budag<span class="accent">.</span></h1>
+          <h2 class="hero__title fade-up" data-i18n="hero.title">Desenvolvedor Full-Stack.</h2>
+          <div class="hero__actions fade-up">
+            <a href="assets/cv-vinicius-budag.pdf" download class="btn btn--primary" data-i18n="hero.cv">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+              Download CV
+            </a>
+            <a href="#contact" class="btn btn--outline" data-i18n="hero.contact">Fale comigo</a>
+          </div>
+        </div>
       </div>
     </div>
     <div class="hero__scroll">
       <div class="hero__scroll-line"></div>
-    </div>
-  </section>
-
-  <!-- About -->
-  <section class="section" id="about">
-    <div class="container">
-      <h2 class="section__title fade-up" data-i18n="about.title">Sobre</h2>
-      <div class="about__content">
-        <div class="about__image fade-up">
-          <div class="about__image-wrapper">
-            <!-- Coloque sua foto em: assets/photo.jpg -->
-            <img src="assets/photo.jpg" alt="Vinícius Budag" class="about__photo"
-                 onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';" />
-            <div class="about__photo-fallback">VB</div>
-          </div>
-        </div>
-        <div class="about__text fade-up">
-          <p data-i18n="about.p1">
-            Desenvolvedor Full-Stack com experiência em projetos reais de produção.
-            Trabalho com <span class="highlight">.NET</span>, <span class="highlight">Angular</span>
-            e <span class="highlight">NestJS</span>, com foco em back-end e arquitetura de APIs REST.
-          </p>
-          <p data-i18n="about.p2">
-            Atualmente atuo em três projetos simultâneos em produção — sistemas jurídicos,
-            gestão de risco e aplicações críticas — enquanto curso Ciência da Computação na
-            <span class="highlight">PUCPR</span>.
-          </p>
-          <div class="about__info">
-            <div class="about__info-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
-              <span>Curitiba, PR</span>
-            </div>
-            <div class="about__info-item">
-              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
-              <span data-i18n="about.edu">Ciência da Computação — PUCPR</span>
-            </div>
-            <div class="about__langs">
-              <div class="lang-badge">
-                <span class="lang-badge__code">PT</span>
-                <span class="lang-badge__level" data-i18n="lang.pt">Nativo</span>
-              </div>
-              <div class="lang-badge">
-                <span class="lang-badge__code">EN</span>
-                <span class="lang-badge__level" data-i18n="lang.en">Fluente · C2</span>
-              </div>
-              <div class="lang-badge">
-                <span class="lang-badge__code">ES</span>
-                <span class="lang-badge__level" data-i18n="lang.es">Básico · A2</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
     </div>
   </section>
 
@@ -119,8 +72,23 @@
           <div class="timeline__marker"></div>
           <div class="timeline__content">
             <div class="timeline__header">
+              <h3 class="timeline__role" data-i18n="exp.role0">Desenvolvedor Full-Stack</h3>
+              <span class="timeline__date" data-i18n="exp.date0">2026 — Presente</span>
+            </div>
+            <p class="timeline__company">CHpro Solutions</p>
+            <ul class="timeline__details">
+              <li data-i18n="exp.d0a">
+                <strong>React + Laravel (PHP)</strong> — Desenvolvimento de sistema para apoiar empresas na adequação à Reforma Tributária brasileira.
+              </li>
+            </ul>
+          </div>
+        </div>
+        <div class="timeline__item fade-up">
+          <div class="timeline__marker"></div>
+          <div class="timeline__content">
+            <div class="timeline__header">
               <h3 class="timeline__role" data-i18n="exp.role1">Desenvolvedor Full-Stack</h3>
-              <span class="timeline__date" data-i18n="exp.date1">2026 — Presente</span>
+              <span class="timeline__date" data-i18n="exp.date1">2026 — set. 2026</span>
             </div>
             <p class="timeline__company" data-i18n="exp.company1">Empresa Confidencial</p>
             <ul class="timeline__details">
@@ -194,7 +162,7 @@
           </div>
           <h3 class="skill-card__title">Back-End</h3>
           <div class="skill-card__tags">
-            <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">NestJS</span><span class="tag">.NET (C#)</span><span class="tag">Python</span><span class="tag">Java</span>
+            <span class="tag">Node.js</span><span class="tag">Express</span><span class="tag">NestJS</span><span class="tag">.NET (C#)</span><span class="tag">Laravel (PHP)</span><span class="tag">Python</span><span class="tag">Java</span>
           </div>
         </div>
         <div class="skill-card fade-up">
@@ -224,6 +192,26 @@
             <span class="tag">Git</span><span class="tag">Linux</span><span class="tag">REST APIs</span><span class="tag">JWT</span><span class="tag">CI/CD</span><span class="tag">Docker</span><span class="tag">Clean Code</span><span class="tag">TDD</span>
           </div>
         </div>
+        <div class="skill-card skill-card--langs fade-up">
+          <div class="skill-card__icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 010 20 15.3 15.3 0 010-20z"/></svg>
+          </div>
+          <h3 class="skill-card__title" data-i18n="skills.langs">Idiomas</h3>
+          <div class="lang-badges">
+            <div class="lang-badge">
+              <span class="lang-badge__code">PT</span>
+              <span class="lang-badge__level" data-i18n="lang.pt">Nativo</span>
+            </div>
+            <div class="lang-badge">
+              <span class="lang-badge__code">EN</span>
+              <span class="lang-badge__level" data-i18n="lang.en">Fluente · C2</span>
+            </div>
+            <div class="lang-badge">
+              <span class="lang-badge__code">ES</span>
+              <span class="lang-badge__level" data-i18n="lang.es">Básico · A2</span>
+            </div>
+          </div>
+        </div>
       </div>
     </div>
   </section>
@@ -234,27 +222,115 @@
       <h2 class="section__title fade-up" data-i18n="proj.title">Projetos</h2>
       <div class="projects__grid">
 
-        <a href="https://github.com/larissa04alves/goTogetherApp" target="_blank" rel="noopener noreferrer" class="project-card project-card--featured fade-up">
-          <!-- Coloque a imagem do GoTogether em: assets/projects/gotogether.png -->
+        <!-- GoTogether -->
+        <div class="project-card project-card--featured project-card--award fade-up">
           <div class="project-card__image project-card__image--gotogether">
-            <img src="assets/projects/gotogether.png" alt="GoTogether" class="project-card__img" />
+            <div class="carousel" data-carousel>
+              <div class="carousel__track">
+                <img src="assets/projects/gotogether.png" alt="GoTogether — logo" class="carousel__slide project-card__img" />
+                <img src="assets/projects/gotogheter0.2.jfif.png" alt="GoTogether — filtros e verificação de identidade" class="carousel__slide project-card__img" />
+                <img src="assets/projects/gotogheter0.5.jfif.png" alt="GoTogether — detalhe da carona e cadastro" class="carousel__slide project-card__img" />
+                <img src="assets/projects/gotogheter1.jpg" alt="Certificados de 1º lugar na Galeria de Projetos PUCPR" class="carousel__slide project-card__img" />
+                <img src="assets/projects/gotogheter2.jpg" alt="Equipe GoTogether na Galeria de Projetos PUCPR" class="carousel__slide project-card__img" />
+              </div>
+              <button type="button" class="carousel__btn carousel__btn--prev" aria-label="Anterior">‹</button>
+              <button type="button" class="carousel__btn carousel__btn--next" aria-label="Próximo">›</button>
+              <div class="carousel__dots"></div>
+            </div>
+            <span class="project-card__badge project-card__badge--award">🏆 1º lugar</span>
             <span class="project-card__badge">Co-founder</span>
           </div>
           <div class="project-card__body">
             <div class="project-card__header">
               <h3 class="project-card__title">GoTogether</h3>
-              <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
             </div>
+            <p class="project-card__award-note" data-i18n="proj.gt.award">
+              🏆 1º lugar na Galeria de Projetos do curso de Bacharelado em Ciência da Computação da PUCPR, na disciplina Experiência Criativa: Inovando Colaborativamente.
+            </p>
             <p class="project-card__description" data-i18n="proj.gt.desc">
-              App que conecta quem faz o mesmo trajeto em hubs de carona — divida um Uber/99 ou ofereça seu carro. Identidade verificada com documento + selfie, filtro exclusivo para mulheres e match por similaridade de rota. MVP validado com ~85% de aceitação.
+              App que conecta pessoas com trajetos parecidos para dividirem caronas com segurança. Cada usuário cadastra suas rotas habituais, cria ou entra em hubs de carona — grupos de viagem para o mesmo trajeto e horário —, troca mensagens pelo chat integrado e avalia a viagem ao final. Identidade verificada com documento + selfie, filtro exclusivo para mulheres e match por similaridade de rota. MVP validado com ~85% de aceitação.
             </p>
             <div class="project-card__tags">
               <span>React</span><span>Express</span><span>TypeScript</span><span>PostgreSQL</span><span>Drizzle ORM</span><span>Tailwind</span>
             </div>
+            <div class="project-card__actions">
+              <a href="https://www.youtube.com/watch?v=dbLwsydsEgg&list=PLIYWSHxRnWm8&index=5" target="_blank" rel="noopener noreferrer" class="project-card__action project-card__action--primary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><polygon points="10 8 16 12 10 16 10 8"/></svg>
+                <span data-i18n="proj.gt.video">Ver vídeo</span>
+              </a>
+              <a href="https://github.com/larissa04alves/goTogetherApp" target="_blank" rel="noopener noreferrer" class="project-card__action project-card__action--secondary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span data-i18n="proj.crud.repo">Repositório</span>
+              </a>
+            </div>
           </div>
-        </a>
+        </div>
 
-        <a href="https://github.com/viniciushbc/Projeto-Sindrome-do-X-Fragil" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
+        <!-- StudySightReading -->
+        <div class="project-card fade-up">
+          <div class="project-card__image project-card__image--ssr">
+            <div class="carousel" data-carousel>
+              <div class="carousel__track">
+                <img src="assets/projects/ssr1.png" alt="StudySightReading — tela principal com a partitura gerada" class="carousel__slide project-card__img" />
+                <img src="assets/projects/ssr2.png" alt="StudySightReading — seleção de instrumento" class="carousel__slide project-card__img" />
+                <img src="assets/projects/ssr3.png" alt="StudySightReading — configuração de acidentes" class="carousel__slide project-card__img" />
+                <img src="assets/projects/ssr4.png" alt="StudySightReading — configuração de figuras rítmicas" class="carousel__slide project-card__img" />
+              </div>
+              <button type="button" class="carousel__btn carousel__btn--prev" aria-label="Anterior">‹</button>
+              <button type="button" class="carousel__btn carousel__btn--next" aria-label="Próximo">›</button>
+              <div class="carousel__dots"></div>
+            </div>
+            <span class="project-card__badge" data-i18n="proj.ssr.badge">MVP completo</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__header">
+              <h3 class="project-card__title">StudySightReading</h3>
+            </div>
+            <p class="project-card__description" data-i18n="proj.ssr.desc">
+              App web que ajuda estudantes de música a treinar a leitura de partitura à primeira vista: gera uma melodia aleatória, mostra a partitura e depois o app toca ela, para o usuário comparar o que leu com o que realmente soa. Possui com controle de andamento, metrônomo e outras funcionalidades. MVP completo, em preparação para lançamento como app (App Store) e também como aplicação web.
+            </p>
+            <div class="project-card__tags">
+              <span>Vite</span><span>TypeScript</span><span>VexFlow</span><span>Tone.js</span>
+            </div>
+            <div class="project-card__actions">
+              <span class="project-card__action project-card__action--disabled" title="Repositório privado">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
+                <span data-i18n="proj.crud.repo">Repositório</span>
+              </span>
+            </div>
+            <p class="project-card__note" data-i18n="proj.ssr.note">🔒 Repositório privado — projeto ainda não publicado.</p>
+          </div>
+        </div>
+
+        <!-- Caseado Ponto Com -->
+        <div class="project-card fade-up">
+          <!-- Coloque a imagem do E-commerce em: assets/projects/ecommerce.png -->
+          <div class="project-card__image project-card__image--ecommerce">
+            <img src="assets/projects/ecommerce.png" alt="E-commerce Caseado Ponto Com" class="project-card__img" />
+            <span class="project-card__badge project-card__badge--wip" data-i18n="proj.ec.badge">Em manutenção</span>
+          </div>
+          <div class="project-card__body">
+            <div class="project-card__header">
+              <h3 class="project-card__title">E-commerce Caseado Ponto Com</h3>
+            </div>
+            <p class="project-card__description" data-i18n="proj.ec.desc">
+              Plataforma de e-commerce com catálogo de produtos, carrinho de compras e fluxo completo de pedidos.
+            </p>
+            <div class="project-card__tags">
+              <span>E-commerce</span><span>Full-Stack</span>
+            </div>
+            <div class="project-card__actions">
+              <span class="project-card__action project-card__action--disabled" title="Repositório privado — projeto em manutenção">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="9" rx="1.5"/><path d="M8 11V7a4 4 0 018 0v4"/></svg>
+                <span data-i18n="proj.crud.repo">Repositório</span>
+              </span>
+            </div>
+            <p class="project-card__note" data-i18n="proj.ec.note">🔒 Repositório privado — projeto em manutenção.</p>
+          </div>
+        </div>
+
+        <!-- Triagem X-Frágil -->
+        <div class="project-card fade-up">
           <!-- Coloque a imagem do X Frágil em: assets/projects/xfragil.png -->
           <div class="project-card__image project-card__image--xfragil">
             <img src="assets/projects/xfragil.png" alt="Triagem Síndrome do X Frágil" class="project-card__img" />
@@ -262,17 +338,23 @@
           <div class="project-card__body">
             <div class="project-card__header">
               <h3 class="project-card__title" data-i18n="proj.xf.title">Triagem Síndrome do X Frágil</h3>
-              <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
             </div>
             <p class="project-card__description" data-i18n="proj.xf.desc">
-              Aplicação clínica para triagem da Síndrome do X Frágil. Avalia sintomas via checklist interativo, calcula scores de risco e gera recomendações para testes genéticos.
+              Aplicação clínica para triagem da Síndrome do X Frágil. Avalia sintomas via checklist interativo, calcula scores de risco e gera recomendações para testes genéticos. Desenvolvido também na disciplina Experiência Criativa: Criando Soluções Computacionais, do curso de Ciência da Computação da PUCPR.
             </p>
             <div class="project-card__tags">
               <span>Angular</span><span>Node.js</span><span>Express</span><span>MySQL</span><span>JWT</span>
             </div>
+            <div class="project-card__actions">
+              <a href="https://github.com/viniciushbc/Projeto-Sindrome-do-X-Fragil" target="_blank" rel="noopener noreferrer" class="project-card__action project-card__action--secondary">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
+                <span data-i18n="proj.crud.repo">Repositório</span>
+              </a>
+            </div>
           </div>
-        </a>
+        </div>
 
+        <!-- CRUD Pedido & Produto -->
         <div class="project-card fade-up">
           <div class="project-card__image project-card__image--crud">
             <img src="assets/projects/crud.png" alt="CRUD Pedido & Produto" class="project-card__img" />
@@ -301,26 +383,6 @@
           </div>
         </div>
 
-        <a href="https://github.com/viniciushbc/e-commerce-caseadopontocom" target="_blank" rel="noopener noreferrer" class="project-card fade-up">
-          <!-- Coloque a imagem do E-commerce em: assets/projects/ecommerce.png -->
-          <div class="project-card__image project-card__image--ecommerce">
-            <img src="assets/projects/ecommerce.png" alt="E-commerce Caseado Ponto Com" class="project-card__img" />
-            <span class="project-card__badge project-card__badge--wip" data-i18n="proj.ec.badge">Em breve</span>
-          </div>
-          <div class="project-card__body">
-            <div class="project-card__header">
-              <h3 class="project-card__title">E-commerce Caseado Ponto Com</h3>
-              <svg class="project-card__arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" width="20" height="20"><path d="M7 17L17 7"/><path d="M7 7h10v10"/></svg>
-            </div>
-            <p class="project-card__description" data-i18n="proj.ec.desc">
-              Plataforma de e-commerce com catálogo de produtos, carrinho de compras e fluxo completo de pedidos.
-            </p>
-            <div class="project-card__tags">
-              <span>E-commerce</span><span>Full-Stack</span>
-            </div>
-          </div>
-        </a>
-
       </div>
     </div>
   </section>
@@ -338,7 +400,7 @@
           <a href="https://github.com/viniciushbc" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="GitHub">
             <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.31 3.435 9.795 8.205 11.385.6.105.825-.255.825-.57 0-.285-.015-1.23-.015-2.235-3.015.555-3.795-.735-4.035-1.41-.135-.345-.72-1.41-1.23-1.695-.42-.225-1.02-.78-.015-.795.945-.015 1.62.87 1.845 1.23 1.08 1.815 2.805 1.305 3.495.99.105-.78.42-1.305.765-1.605-2.67-.3-5.46-1.335-5.46-5.925 0-1.305.465-2.385 1.23-3.225-.12-.3-.54-1.53.12-3.18 0 0 1.005-.315 3.3 1.23.96-.27 1.98-.405 3-.405s2.04.135 3 .405c2.295-1.56 3.3-1.23 3.3-1.23.66 1.65.24 2.88.12 3.18.765.84 1.23 1.905 1.23 3.225 0 4.605-2.805 5.625-5.475 5.925.435.375.81 1.095.81 2.22 0 1.605-.015 2.895-.015 3.3 0 .315.225.69.825.57A12.02 12.02 0 0024 12c0-6.63-5.37-12-12-12z"/></svg>
           </a>
-          <a href="https://linkedin.com/in/viniciushbc" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="LinkedIn">
+          <a href="https://www.linkedin.com/in/viniciushbcoelho/" target="_blank" rel="noopener noreferrer" class="contact__social" aria-label="LinkedIn">
             <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
           </a>
         </div>
@@ -348,9 +410,24 @@
 
   <footer class="footer">
     <div class="container">
+      <div class="footer__info">
+        <div class="footer__info-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0118 0z"/><circle cx="12" cy="10" r="3"/></svg>
+          <span>Curitiba, PR</span>
+        </div>
+        <div class="footer__info-item">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 10 3 12 0v-5"/></svg>
+          <span data-i18n="about.edu">Ciência da Computação — PUCPR</span>
+        </div>
+      </div>
       <p data-i18n="footer.text">Desenvolvido por <span class="highlight">Vinícius Budag</span></p>
     </div>
   </footer>
+
+  <div class="lightbox" id="lightbox" hidden>
+    <button type="button" class="lightbox__close" aria-label="Fechar">&times;</button>
+    <img src="" alt="" class="lightbox__img" />
+  </div>
 
   <script src="script.js"></script>
 </body>
